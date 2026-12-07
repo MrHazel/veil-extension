@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veil privacy policy</title><meta name="description" content="How Veil handles your data: it runs on your device and sends nothing to its developer.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 24 24' width='24' height='24' aria-hidden='true'><rect width='24' height='24' rx='6' fill='%23536CDA'/><path d='M6 5.1 12 4.8 18 5.1V12.4C18 15.8 15.4 18.4 12 20.2 8.6 18.4 6 15.8 6 12.4Z' fill='%23fff' fill-opacity='0.96'/></svg>">
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--card:#fff;--text:#12151c;--muted:#525a6b;--line:#e4e7ed;--accent:#445ee3;--fill:#445ee3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0d12;--card:#12151c;--text:#e8ebf2;--muted:#a1a8b8;--line:#232836;--accent:#8aa1ff;--fill:#536cda}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}header,footer,main{max-width:1000px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:20px;color:var(--text);text-decoration:none}
+nav a{margin-left:20px;color:var(--muted);text-decoration:none}nav a:hover{color:var(--text)}@media (max-width:560px){nav .store{display:none}}
+footer{color:var(--muted);font-size:14px;padding-top:40px;padding-bottom:48px;border-top:1px solid var(--line);margin-top:64px}
+.doc h1{font-size:2rem;letter-spacing:-.02em;margin:16px 0 .25em}.doc h2{font-size:1.25rem;margin:2.2em 0 .6em}.doc em{color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.94rem;background:var(--card)}th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+code{font-size:.88em;background:var(--line);padding:1px 5px;border-radius:4px}main.doc{max-width:820px}</style></head><body>
+<header><a class="brand" href="../"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#536CDA"/><path d="M6 5.1 12 4.8 18 5.1V12.4C18 15.8 15.4 18.4 12 20.2 8.6 18.4 6 15.8 6 12.4Z" fill="#fff" fill-opacity="0.96"/></svg>Veil</a><nav><a class="store" href="https://chromewebstore.google.com/detail/veil/aekkknmkgimooipndddamnblocieioka">Chrome Web Store</a><a href="../privacy/">Privacy</a><a href="https://github.com/MrHazel/veil-extension/issues">Support</a></nav></header>
+<main class="doc"><h1>Veil privacy policy</h1>
+<p><em>Last updated: 2 December 2026 · applies to Veil 1.4.0 and later</em></p>
+<p><strong>Short version:</strong> Veil runs on your device. It has no accounts, no analytics, no telemetry and no servers of its own. The developer of Veil never receives information about you or the sites you visit.</p>
+<h2>Who makes Veil</h2>
+<p>Veil is published by Veil Privacy, an independent developer. Questions about this policy: email <a href="mailto:veil.help.desk@gmail.com">veil.help.desk@gmail.com</a> or open an issue at <a href="https://github.com/MrHazel/veil-extension/issues">github.com/MrHazel/veil-extension/issues</a>.</p>
+<h2>What Veil stores, and where</h2>
+<p>Everything Veil keeps stays in your browser's extension storage on your device:</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Why</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your settings (switches, levels, per-site choices, hidden elements, custom CSS, your filter rules and lists, user scripts)</td>
+<td>So Veil behaves the way you set it</td>
+<td>Until you change them, reset Veil or remove it</td>
+</tr>
+<tr>
+<td>Statistics, <strong>only if you turn them on</strong> (Insights)</td>
+<td>Charts of how many ads and trackers were blocked</td>
+<td>Counts per hour for 31 days. Never which sites.</td>
+</tr>
+<tr>
+<td>Activity log, <strong>only if you turn it on</strong> (Advanced → Logs)</td>
+<td>So you can see what Veil did</td>
+<td>Up to 2,000 entries, until you clear it</td>
+</tr>
+<tr>
+<td>Temporary email address and its login token, if you create one</td>
+<td>To show that inbox</td>
+<td>Until you delete it</td>
+</tr>
+<tr>
+<td>Short-lived facts about each tab (blocked counts, cookie-banner result)</td>
+<td>For the popup</td>
+<td>Until the tab or browser closes</td>
+</tr>
+</tbody>
+</table>
+<p>Settings export files are created only when you click <strong>Export</strong>, and are saved where you choose.</p>
+<p>Removing Veil from your browser deletes everything it stored.</p>
+<h2>Network requests Veil makes</h2>
+<p>The blocking lists and the dangerous-site list are <strong>built into Veil</strong> and checked on your device. Visiting a site never triggers a lookup on a server, except for the optional YouTube dislike counts described below. Veil only contacts the network in these cases, each part of a feature you can turn off:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What is sent, to whom</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sponsor segments on YouTube</strong> (on by default; Settings → Clean → Advanced)</td>
+<td>The first 4 characters of a SHA-256 hash of the video ID, to SponsorBlock (sponsor.ajay.app). Many videos share each prefix, so the service can't tell which one you're watching.</td>
+<td>When you open a YouTube video</td>
+</tr>
+<tr>
+<td><strong>Link preview</strong> (Alt + hover)</td>
+<td>A request without cookies to the short link itself, only for known URL shorteners (bit.ly, t.co and similar), to see where it leads. Ordinary links are never contacted.</td>
+<td>Only when you hold Alt over a short link</td>
+</tr>
+<tr>
+<td><strong>Dark mode</strong> (off by default)</td>
+<td>A request without cookies for a stylesheet that the page you're on has already loaded from another address, so its colours can be darkened. Nothing about you is added.</td>
+<td>When dark mode is on and a page uses such a stylesheet</td>
+</tr>
+<tr>
+<td><strong>Twitch ad-break removal</strong> (on by default; Settings → Clean)</td>
+<td>When a stream starts with an ad, a request to Twitch itself (gql.twitch.tv, usher.ttvnw.net) for an ad-free copy of the same stream, as Twitch's embedded player would. No cookies are added and nothing goes anywhere but Twitch.</td>
+<td>Only when Twitch serves an ad at the start of a stream</td>
+</tr>
+<tr>
+<td><strong>Update filter lists daily</strong> (on by default; Settings → Clean → Advanced)</td>
+<td>Plain downloads of the built-in filter lists from their publishers: easylist.to, easylist-downloads.adblockplus.org, secure.fanboy.co.nz and ublockorigin.github.io. Nothing about you or your browsing is sent.</td>
+<td>Once a day, and when you click Update lists</td>
+</tr>
+<tr>
+<td><strong>Show YouTube dislikes</strong> (off by default; Settings → Clean → Advanced)</td>
+<td>The ID of each YouTube video you open, to returnyoutubedislikeapi.com, which answers with an estimated dislike count. No cookies are sent.</td>
+<td>Only after you turn it on, when you open a YouTube video</td>
+</tr>
+<tr>
+<td><strong>Your own filter lists</strong></td>
+<td>A download of each list from the address you entered</td>
+<td>When you add a list, and once a day</td>
+</tr>
+<tr>
+<td><strong>Temporary email</strong></td>
+<td>Requests to mail.tm to create the inbox and read its messages</td>
+<td>When you create or open the inbox, and once a minute while you have an address (to tell you about new mail)</td>
+</tr>
+</tbody>
+</table>
+<p>These services are run by other people and have their own privacy policies. Veil sends them only what is listed above.</p>
+<p>Veil never sends your browsing history, the addresses of pages you visit, your cookies or your settings to anyone, including its developer.</p>
+<p>Like any extension that blocks content, Veil sees the addresses of pages and requests in your browser in order to decide what to block. That happens on your device and isn't recorded, except in the optional activity log described above.</p>
+<h2>Permissions, in plain words</h2>
+<ul>
+<li><strong>Read and change data on all websites</strong> (<code>&lt;all_urls&gt;</code>, <code>scripting</code>): to hide ads, reject cookie banners, add fingerprinting protection and run the features you turn on, on any site you visit.</li>
+<li><strong>Block content</strong> (<code>declarativeNetRequest</code>): to block ads, trackers and malware requests using the browser's built-in, private blocking engine.</li>
+<li><strong>Navigation and requests</strong> (<code>webNavigation</code>, <code>webRequest</code>): to warn before dangerous sites, notice when a secure connection fails, close pop-up ads, and show the live request log (only while that page is open).</li>
+<li><strong>Privacy settings</strong> (<code>privacy</code>): to stop WebRTC from revealing your local IP address.</li>
+<li><strong>Downloads</strong> (<code>downloads</code>): to stop downloads from known malware sites, ask before keeping risky files, and save a video when you click Download in the media panel.</li>
+<li><strong>Browsing data</strong> (<code>browsingData</code>): for <strong>Forget this site</strong> and <strong>Clear site data on close</strong>, which delete one site's cookies and storage.</li>
+<li><strong>Context menus, clipboard</strong> (<code>contextMenus</code>, <code>clipboardWrite</code>): for <strong>Copy clean link</strong>, <strong>Invert image colours</strong>, and copying passwords and your temporary address.</li>
+<li><strong>Notifications</strong> (<code>notifications</code>): to tell you about new mail in your temporary inbox, and to confirm keyboard shortcuts that copy a password or address.</li>
+<li><strong>Storage, alarms, active tab</strong> (<code>storage</code>, <code>unlimitedStorage</code>, <code>alarms</code>, <code>activeTab</code>): to save your settings and the daily list updates, run timers (take a break, list updates, idle tabs) and show the current tab's blocked count.</li>
+<li><strong>Optional, asked for only when you turn them on:</strong> statistics history (<code>declarativeNetRequestFeedback</code>) and user scripts (<code>userScripts</code>).</li>
+</ul>
+<h2>Your choices</h2>
+<p>Every feature that contacts the network can be switched off in Settings. Because Veil's developer holds no data about you, there is nothing to request, correct or delete from the developer; your data lives only in your browser, and removing Veil deletes it.</p>
+<h2>Children</h2>
+<p>Veil isn't directed at children and collects no personal information from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published with the update and the date above changes.</p></main>
+<footer>Veil is published by Veil Privacy. · <a href="https://chromewebstore.google.com/detail/veil/aekkknmkgimooipndddamnblocieioka">Chrome Web Store</a> · <a href="../privacy/">Privacy policy</a> · <a href="https://github.com/MrHazel/veil-extension/issues">Support and bug reports</a> · <a href="mailto:veil.help.desk@gmail.com">veil.help.desk@gmail.com</a></footer>
+</body></html>
