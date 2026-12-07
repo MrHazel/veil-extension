@@ -148,11 +148,12 @@ img { max-width: 100%; }
 .doc code { font-size: 0.86em; background: var(--raised); padding: 2px 6px; border-radius: 5px; color: var(--text); }
 .doc .summary { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 24px 0; }
 .doc .summary p { margin: 0; }
-.toc { margin: 24px 0 8px; padding: 0; list-style: none; columns: 2; column-gap: 32px; font-size: 15px; }
-.toc li { margin: 0 0 6px; break-inside: avoid; }
-.toc a { color: var(--muted); text-decoration: none; }
-.toc a:hover { color: var(--text); text-decoration: underline; }
-@media (max-width: 640px) { .toc { columns: 1; } }
+.toc { margin: 24px 0 8px; font-size: 15px; }
+.toc p { margin: 0 0 8px; font-size: 13px; font-weight: 500; color: var(--faint); }
+.toc ol { margin: 0; padding-left: 1.4em; color: var(--faint); }
+.toc li { margin: 0 0 6px; padding-left: 4px; }
+.toc a { color: var(--accent); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.toc a:hover { text-decoration-color: currentColor; }
 .table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .table table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .table th, .table td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--line); }
