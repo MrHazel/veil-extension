@@ -61,7 +61,7 @@ img { max-width: 100%; }
 
 /* Story: text on the left, one browser window pinned on the right that follows it */
 .story { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 64px; }
-.step { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; padding: 48px 0; grid-column: 1; }
+.step { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; padding: 48px 0; grid-column: 1; }
 .step.hero { min-height: calc(100vh - 72px); padding-top: 24px; }
 .step h1 { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 600; margin: 0; }
 .step h2 { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; margin: 0 0 14px; }
@@ -81,11 +81,11 @@ img { max-width: 100%; }
 .ext { position: relative; width: 28px; height: 28px; display: grid; place-items: center; }
 .badge { position: absolute; right: -6px; bottom: -2px; min-width: 22px; height: 16px; padding: 0 4px; border-radius: 8px; background: #2f7d4f; color: #fff; font: 600 10px/16px var(--font); text-align: center; font-variant-numeric: tabular-nums; transition: opacity 0.2s; }
 .screen { position: relative; aspect-ratio: 16 / 10; background: var(--raised); }
-.layer { position: absolute; inset: 0; opacity: 0; transition: opacity 0.45s ease; }
+.layer { position: absolute; inset: 0; opacity: 0; }
+/* Without the script, the first screen shows. */
+html:not(.js-story) .layer[data-on="0"] { opacity: 1; }
 .layer img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
-.layer.on { opacity: 1; }
-.layer.popup { inset: 8px 12px auto auto; width: 34%; transform: translateY(-8px); transition: opacity 0.3s ease, transform 0.3s ease; }
-.layer.popup.on { transform: none; }
+.layer.popup { inset: 8px 12px auto auto; width: 34%; }
 .layer.popup img { height: auto; border-radius: 12px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12), 0 18px 48px rgba(0, 0, 0, 0.28); }
 .caption { margin: 14px 4px 0; font-size: 14px; color: var(--faint); min-height: 1.6em; }
 
@@ -97,10 +97,10 @@ img { max-width: 100%; }
   .bar { height: 36px; }
   .dots { display: none; }
   .caption { display: none; }
-  .step:not(.hero) { min-height: 56vh; }
+  .step:not(.hero) { min-height: 50vh; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .layer, .layer.popup, .badge { transition: none; }
+  .badge { transition: none; }
 }
 
 /* Sections after the story */
